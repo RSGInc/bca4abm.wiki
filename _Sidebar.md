@@ -1,6 +1,6 @@
 Getting Started
   - [Installation](Installation)
-  - [Getting Started](Getting Started)
+  - [Running the Model](Running the Model)
 
 Files
   - [Inputs](Inputs)
