@@ -1,6 +1,4 @@
-[Home](Home)
-
-Getting Started
+  - [Home](Home)
   - [Installation](Installation)
   - [Running the Model](Running the Model)
   - [Configuration](Configuration)
