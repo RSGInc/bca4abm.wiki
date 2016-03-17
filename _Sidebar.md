@@ -5,6 +5,6 @@ Getting Started
   - [Running the Model](Running the Model)
 
 Files/Folders/Setup
+  - [Configuration](Configuration)
   - [Inputs](Inputs)
   - [Outputs](Outputs)
-  - [Configuration](Configuration)
