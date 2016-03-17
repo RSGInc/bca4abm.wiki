@@ -8,6 +8,8 @@ bca4abm exposes most of its calculations in CSV files that contain numpy and pan
 ### Base and built alternatives
 bca4abm requires model outputs for both a base and a build alternative.  The required model outputs which are input to bca4abm need to be the same in each alternative.  The values in the model outputs can be different, but the files, the formats, the number of matrices, etc. all need to be the same.  
 
+All base and build alternative inputs are specified in the [Data folder](https://github.com/RSGInc/bca4abm/wiki/Configuration#data-folder-files).  All model outputs are input to bca4abm in either CSV format or [open matrix](https://github.com/osPlanning/omx) (OMX) format.  
+
 ### bca4abm module steps
  1. initialize_output_store - creates the HDF5 output file
  2. demographics_processor - processes persons for disaggregate calculations
