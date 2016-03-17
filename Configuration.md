@@ -9,4 +9,5 @@
      - crash model settings for the daily link module
      - tour purpose work code mappings
      - base and build input table definitions for mapping table field names to expected table keys
-  2. 
+  2. demographics.csv - Python/pandas expressions for the demographics processor
+  3. [auto_ownership.csv](example/configs/auto_ownership.csv) - Python/pandas expressions for the auto ownership processor
