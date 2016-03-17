@@ -14,4 +14,5 @@
   - https://github.com/RSGInc/bca4abm.git
 
 ## Install bca4abm as a package
-  - Run example\install_bca4abm.bat
+  - Open a command line window in the example folder
+  - Run install_bca4abm.bat
