@@ -9,5 +9,11 @@
      - crash model settings for the daily link module
      - tour purpose work code mappings
      - base and build input table definitions for mapping table field names to expected table keys
-  2. [demographics.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/demographics.csv) - Python/pandas expressions for the demographics processor
-  3. [auto_ownership.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/auto_ownership.csv) - Python/pandas expressions for the auto ownership processor
+  2. Python/pandas expressions for the various processors
+     - [demographics.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/demographics.csv) - demographics processor
+     - [person_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/person_trips.csv) - person trips processor
+     - [auto_ownership.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/auto_ownership.csv) - auto ownership processor
+     - [physical_activity_trip.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/physical_activity_trip.csv) and [physical_activity_person.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/physical_activity_person.csv) - physical activity processor
+     - [aggregate_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/aggregate_trips.csv) - aggregate trips processor
+     - [link_daily.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/link_daily.csv) - daily link processor
+     - [link.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/link.csv) - time period link processor
