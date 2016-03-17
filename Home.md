@@ -3,7 +3,7 @@ bca4abm is an open platform for performing Benefit-cost analysis comparing scena
 ## Overview
 
 ### Exposed calculations via numpy and pandas expressions
-bca4abm exposes most of its calculations in CSV files that contain numpy and pandas expression that operate on the input data tables and matrices.  This avoid having to modify Python code when making changes to the model calculations.  An example of the expressions is in the auto_ownership cost config file - [auto_ownership.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/auto_ownership.csv).
+bca4abm exposes most of its calculations in CSV files that contain numpy and pandas expression that operate on the input data tables and matrices.  This avoid having to modify Python code when making changes to the model calculations.  An example of the expressions is in the auto_ownership cost config file - [auto_ownership.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/auto_ownership.csv).  Refer to the [Expressions](Expressions) page for more info.
 
 ### Base and built alternatives
 bca4abm requires model outputs for both a base and a build alternative.  The required model outputs which are input to bca4abm need to be the same in each alternative.  The values in the model outputs can be different, but the files, the formats, the number of matrices, etc. all need to be the same.  
