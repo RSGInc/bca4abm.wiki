@@ -1,8 +1,8 @@
 Getting Started
-  - Installation
-  - Getting Started
+  - [Installation](Installation)
+  - [Getting Started](Getting Started)
 
 Files
-  - Inputs
-  - Outputs
-  - Configuration
+  - [Inputs](Inputs)
+  - [Outputs](Outputs)
+  - [Configuration](Configuration)
