@@ -1,5 +1,5 @@
 ## Configuration files
-  1. [settings.yaml](https://github.com/RSGInc/bca4abm/blob/master/example/configs/settings.yaml) - this is the main settings file for the model run.  It contains a number of global settings, such as:
+  1. [settings.yaml](https://github.com/RSGInc/bca4abm/blob/master/example/configs/settings.yaml) - the main settings file for the model run.  The keys specified in this file can be used in the expression tables below.  This file contains a number of global settings such as:
      - discount rate and annualization factor for all modules
      - poverty thresholds for the demographic module
      - annual cost per vehicle for the auto ownership module
