@@ -9,7 +9,7 @@ Much of the power of the bca4abm framework comes from being able to specify Pyth
   - @ expressions refer to a Python object other than the current table
   - when editing the CSV files in Excel, use single quote - ' - at the start of a cell to get Excel to accept the expression
 
-## Reserved keywords for tables and/or matrices 
+## Reserved keywords for tables and/or matrices
   1. aggregate_trips.csv references the fields in aggregate_data_manifest.csv as: base_trips, build_trips, base_ivt, build_ivt, vot, aoc_units, base_aoc, build_aoc, toll_units, base_toll, build_toll
   2. auto_ownership.csv, demographics.csv, physical_activity_person.csv - persons - person table
   3. link.csv, link_daily.csv - links - links table
