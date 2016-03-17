@@ -45,6 +45,8 @@
         - [freight_tollcost.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/freight_tollcost.csv) - build version of the freight toll cost skim contained in testlos.omx
         - [freight_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/freight_trips.csv) - build version of the freight trips contained in testtrips.omx
   3. Link data
+    - [link_data_manifest.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/link_data_manifest.csv) - link time period tables to process in link processor
+    - [fuel_consumption.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/fuel_consumption.csv) - fuel consumption rates for auto and truck at different speeds
     - base-matrices folder
       - [link_ampk.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/link_ampk.csv) - base alternative AM peak link records
       - [link_daily.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/link_daily.csv) - base alternative daily link records
