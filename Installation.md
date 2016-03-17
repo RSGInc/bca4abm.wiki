@@ -13,5 +13,5 @@
 ## Clone the bca4abm repo to your machine
   - https://github.com/RSGInc/bca4abm.git
 
-## Install bca4abm as a package in the Anaconda Python instance
+## Install bca4abm as a package
   - Run example\install_bca4abm.bat
