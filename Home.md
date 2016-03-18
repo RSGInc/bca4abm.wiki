@@ -10,7 +10,7 @@ bca4abm requires model outputs for both a base and a build alternative.  The req
 
 All base and build alternative inputs are specified in the [Data folder](https://github.com/RSGInc/bca4abm/wiki/Configuration#data-folder-files).  All model outputs are input to bca4abm in either CSV format or [open matrix](https://github.com/osPlanning/omx) (OMX) format.  bca4abm outputs are described on the [Outputs](Outputs) page.
 
-### bca4abm module steps
+### bca4abm module steps (as defined in [run_bca.py](https://github.com/RSGInc/bca4abm/blob/master/example/run_bca.py))
  1. initialize_output_store - creates the HDF5 output file
  2. demographics_processor - disaggregate person calculations
  2. person_trips_processor - disaggregate trip calculations
