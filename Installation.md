@@ -15,4 +15,5 @@
 
 ## Install bca4abm as a package
   - Open a command line window in the example folder
+  - Set the PYPATH variable in install_bca4abm.bat to the Anaconda install
   - Run install_bca4abm.bat
