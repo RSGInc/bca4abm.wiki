@@ -11,7 +11,7 @@
      - crash model settings for the daily link module
      - tour purpose work code mappings
      - base and build input table definitions for mapping table field names to expected table keys
-  2. Python/pandas expressions for the various processors
+  2. Python/pandas/numpy expressions for the various processors
      - [demographics.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/demographics.csv) - demographics processor
      - [person_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/person_trips.csv) - person trips processor
      - [auto_ownership.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/auto_ownership.csv) - auto ownership processor
