@@ -1,6 +1,7 @@
 ## Config folder files
 
   1. [settings.yaml](https://github.com/RSGInc/bca4abm/blob/master/example/configs/settings.yaml) - the main settings file for the model run.  The keys specified in this file can be used in the expression tables below.  This file contains a number of global settings such as:
+     - dump = T or F and specifies if bca4abm should write the [output intermediate CSV tables](Outputs)
      - discount rate and annualization factor for all modules
      - poverty thresholds for the demographic module
      - annual cost per vehicle for the auto ownership module
@@ -37,7 +38,7 @@
         - [testlos.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/testlos.omx) - build alternative level-of-service matrices - IVT, opercost, tollcost
         - [testtrips.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/testtrips.omx) - build alternative trips
   3. Link data
-    - [link_data_manifest.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/link_data_manifest.csv) - link time period tables to process in link processor
+    - [link_data_manifest.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/link_data_manifest.csv) - link time period tables to process in link processor.  The daily like table is not specified since it is handled by a separate daily link processor.
     - base-matrices folder
       - [link_ampk.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/link_ampk.csv) - base alternative AM peak link records
       - [link_daily.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/link_daily.csv) - base alternative daily link records
