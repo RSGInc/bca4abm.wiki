@@ -3,7 +3,7 @@
 
 Measure | Module | Description | Unit
 --------|--------|-------------|-----
-AO_base_auto_ownership_cost | disaggregate auto ownership | dollars per year | 
+AO_base_auto_ownership_cost | disaggregate auto ownership |  | dollars per year
 AO_build_auto_ownership_cost | disaggregate auto ownership |  | 
 AO_diff_auto_ownership_cost | disaggregate auto ownership |  | 
 AT_aoc_benefit | aggregate |  | 
