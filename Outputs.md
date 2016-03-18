@@ -48,10 +48,12 @@ persons | number of persons |          |
      - aggregate_trips
      - link_daily_results
 
-## Aggregate results
+## Intermediate outputs for debugging
+
+### Aggregate results
   - aggregate_trips_benefits.csv - aggregate measures for each row defined in aggregate_data_manifest.csv
 
-## Disaggregate results
+### Disaggregate results
   - coc_results.csv - results by community of concern
   - coc_silos.csv - measure by community of concern
   - auto_ownership.csv - results by person
@@ -59,5 +61,5 @@ persons | number of persons |          |
   - physical_activity.csv - results by person
   - trips_with_demographics.csv - results by trip
 
-## Link results
-  - ?
+### Link results
+  - will be added
