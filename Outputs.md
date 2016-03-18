@@ -3,13 +3,13 @@
   - summary_results.csv - all measures
 
 ## Aggregate results
-  - aggregate_trips_benefits.csv
+  - aggregate_trips_benefits.csv - aggregate measures by row in the aggregate_data_manifest.csv table
 
 ## Disaggregate results
-  - auto_ownership.csv
-  - coc_results.csv
-  - coc_silos.csv
-  - persons_merged.csv
-  - physical_activity.csv
-  - trips_with_demographics.csv
+  - auto_ownership.csv - results by person
+  - coc_results.csv - results by community of concern
+  - coc_silos.csv - measure by community of concern
+  - persons_merged.csv - results by person
+  - physical_activity.csv - results by person
+  - trips_with_demographics.csv - results by trip
 
