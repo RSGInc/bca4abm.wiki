@@ -33,17 +33,9 @@
     - base-matrices folder
         - [testlos.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/testlos.omx) - base alternative level-of-service matrices - IVT, opercost, tollcost
         - [testtrips.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/testtrips.omx) - base alternative trips
-        - [freight_ivt.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/freight_ivt.csv) - text version of the freight IVT skim contained in testlos.omx
-        - [freight_opercost.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/freight_opercost.csv) - text version of the freight operating cost skim contained in testlos.omx
-        - [freight_tollcost.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/freight_tollcost.csv) - text version of the freight toll cost skim contained in testlos.omx
-        - [freight_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/freight_trips.csv) - text version of the freight trips contained in testtrips.omx
     - build-matrices folder
         - [testlos.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/testlos.omx) - build alternative level-of-service matrices - IVT, opercost, tollcost
         - [testtrips.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/testtrips.omx) - build alternative trips
-        - [freight_ivt.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/freight_ivt.csv) - build version of the freight IVT skim contained in testlos.omx
-        - [freight_opercost.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/freight_opercost.csv) - build version of the freight operating cost skim contained in testlos.omx
-        - [freight_tollcost.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/freight_tollcost.csv) - build version of the freight toll cost skim contained in testlos.omx
-        - [freight_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/freight_trips.csv) - build version of the freight trips contained in testtrips.omx
   3. Link data
     - [link_data_manifest.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/link_data_manifest.csv) - link time period tables to process in link processor
     - base-matrices folder
