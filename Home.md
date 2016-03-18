@@ -14,7 +14,7 @@ All base and build alternative inputs are specified in the [Data folder](https:/
  1. initialize_output_store - creates the HDF5 output file
  2. demographics_processor - disaggregate person calculations
  2. person_trips_processor - disaggregate trip calculations
- 2. auto_ownership_processor - disaggregate person (and household) auto ownership calculations
+ 2. auto_ownership_processor - disaggregate person (and HH) auto ownership calculations
  2. physical_activity_processor - disaggregate person and trip physical activity calculations
  2. aggregate_trips_processor - aggregate (matrix-based) calculations
  2. link_daily_processor - daily link-based calculations
