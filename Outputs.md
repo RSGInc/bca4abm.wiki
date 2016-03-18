@@ -41,7 +41,12 @@ PT_walk_time | disaggregate person trips |  |
 PT_work | disaggregate person trips |  | 
 persons | number of persons |          |
 
-  - bca_results.h5 - HDF5 database, which can be viewed with the [OMX viewer](https://github.com/osPlanning/omx/wiki/OMX-Viewer).  The tables in this database are stored in an internal pandas format which is not very user friendly.
+  - bca_results.h5 - HDF5 database, which can be viewed with the [OMX viewer](https://github.com/osPlanning/omx/wiki/OMX-Viewer).  The tables listed below are stored in an internal pandas format which is not very user friendly.
+     - summary_table
+     - coc_results
+     - link_results
+     - aggregate_trips
+     - link_daily_results
 
 ## Aggregate results
   - aggregate_trips_benefits.csv - aggregate measures by row in the aggregate_data_manifest.csv table
