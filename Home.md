@@ -12,12 +12,12 @@ All base and build alternative inputs are specified in the [Data folder](https:/
 
 ### bca4abm module steps
  1. initialize_output_store - creates the HDF5 output file
- 2. demographics_processor - processes persons for disaggregate calculations
- 2. person_trips_processor - processes disaggregate trips for disaggregate calculations
- 2. auto_ownership_processor - processes person and household auto ownership for disaggregate calculations
- 2. physical_activity_processor - processes disaggregate trips for calculating physical activity for disaggregate calculations
- 2. aggregate_trips_processor - processes aggregate (matrix-based) trips for aggregate calculations
- 2. link_daily_processor - processes daily link results for link-based calculations
- 2. link_processor - processes user specified time period link results for link-based calculations
- 2. write_results - writes all calculations measures to the HDF5 output file
- 2. print_results - prints each measure to the console
+ 2. demographics_processor - disaggregate person calculations
+ 2. person_trips_processor - disaggregate trip calculations
+ 2. auto_ownership_processor - disaggregate person (and household) auto ownership calculations
+ 2. physical_activity_processor - disaggregate person and trip physical activity calculations
+ 2. aggregate_trips_processor - aggregate (matrix-based) calculations
+ 2. link_daily_processor - daily link-based calculations
+ 2. link_processor - time period link-based calculations
+ 2. write_results - writes measures to output files
+ 2. print_results - prints measures to the console
