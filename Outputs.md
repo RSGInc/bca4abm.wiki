@@ -49,7 +49,7 @@ persons | number of persons |          |
      - link_daily_results
 
 ## Aggregate results
-  - aggregate_trips_benefits.csv - aggregate measures by row in the aggregate_data_manifest.csv table
+  - aggregate_trips_benefits.csv - aggregate measures for each row defined in aggregate_data_manifest.csv
 
 ## Disaggregate results
   - coc_results.csv - results by community of concern
