@@ -1,7 +1,7 @@
 ## Config folder files
 
-  1. [settings.yaml](https://github.com/RSGInc/bca4abm/blob/master/example/configs/settings.yaml) - the main settings file for the model run.  
-    1. The keys specified in this file can be used in the expression tables below.  This file contains a number of global settings such as:
+  1. [settings.yaml](https://github.com/RSGInc/bca4abm/blob/master/example/configs/settings.yaml) - the main settings file for the model run, which includes:
+    1. Global keys that can be used in the expression tables described below:
      - discount rate and annualization factor for all modules
      - poverty thresholds for the demographic module
      - annual cost per vehicle for the auto ownership module
@@ -12,8 +12,8 @@
     2. Settings
      - dump = True or False and specifies if bca4abm should write the [output intermediate CSV tables](Outputs#intermediate-outputs-for-debugging)
      - tour purpose work code mappings
-    3. Table definitions
-     - base and build input table definitions for mapping table field names to expected table keys
+    3. Table definitions, including field mappings and a list of fields to load into memory
+     - base and build input table definitions for mapping table field names to expected table keys.  Each table includes a mapping with the raw CSV table field name followed by the name to use in expressions.  All fields to be used in expressions must be in the mapping since the mapping defines which fields are loaded into memory.
   2. Python/pandas/numpy expressions for the various processors
      - [demographics.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/demographics.csv) - demographics processor
      - [person_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/person_trips.csv) - person trips processor
