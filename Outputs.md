@@ -1,5 +1,5 @@
 ## Overall
-  - summary_results.csv - all measures
+  - summary_results.csv - all measures as described in the table below.
 
 Measure | Module | Description | Unit
 --------|--------|-------------|-----
