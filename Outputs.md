@@ -1,5 +1,5 @@
 ## Overall
-  - summary_results.csv - all measures as described in the table below.
+  - summary_results.csv - all measures calculated by the program.  The table below has the measures for the example.
 
 Measure | Module | Description | Unit
 --------|--------|-------------|-----
