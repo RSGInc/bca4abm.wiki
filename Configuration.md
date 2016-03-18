@@ -1,7 +1,7 @@
 ## Config folder files
 
   1. [settings.yaml](https://github.com/RSGInc/bca4abm/blob/master/example/configs/settings.yaml) - the main settings file for the model run.  The keys specified in this file can be used in the expression tables below.  This file contains a number of global settings such as:
-     - dump = T or F and specifies if bca4abm should write the [output intermediate CSV tables](Outputs)
+     - dump = True or False and specifies if bca4abm should write the [output intermediate CSV tables](Outputs)
      - discount rate and annualization factor for all modules
      - poverty thresholds for the demographic module
      - annual cost per vehicle for the auto ownership module
