@@ -6,7 +6,6 @@ Much of the power of the bca4abm framework comes from being able to specify Pyth
   - the target field in the expressions file will create a new pandas table field that can be referenced later in the expression file and will be saved in the output tables
   - specifying a target field with `_underscore` will create a temporary variable that is not saved to the pandas table
   - comments are specified with `#`
-  - `@` expressions allow you to refer to Python object outside of the current pandas table.  There are two different eval environments supported by bca4abm - Python [eval](https://docs.python.org/2/library/functions.html#eval) and pandas [eval](http://pandas.pydata.org/pandas-docs/stable/generated/pandas.eval.html).  Using `@` uses Python eval.  The `@` is required for all aggregate (matrix) expressions.
   - when editing the CSV files in Excel, use single quote `'` or space ` ` at the start of a cell to get Excel to accept the expression
   - the reserved keywords below for table names are just for clarity, in all cases you can also refer to the table as `df`
 
