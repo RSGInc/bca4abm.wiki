@@ -62,4 +62,5 @@ persons | number of persons |          |
   - trips_with_demographics.csv - results by trip
 
 ### Link results
-  - will be added
+  - link_benefits.csv - link benefits by time period
+  - link_daily_benefits.csv - daily link benefits
