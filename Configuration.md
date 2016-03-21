@@ -33,18 +33,18 @@
     - [buildtrips_normal.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/buildtrips_normal.csv) - build alternative trips with build alternative trip level-of-service
     - [buildtrips_baselos.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/buildtrips_baselos.csv) - build alternative trips with base alternative trip level-of-service
   2. Aggregate data
-    - [aggregate_data_manifest.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/aggregate_data_manifest.csv) - aggregate markets for which to apply the aggregate calculations defined in [aggregate_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/aggregate_trips.csv) - each row in the manifest contains a trip matrix, an in-vehicle time matrix, an auto operating cost matrix, and a toll matrix.  Each matrix will be loaded for the base and build alternative from the base-matrices and build-matrices folders.  These matrices + the additional settings in each row for units, value-of-time, etc. are referenced in the expressions. 
-    - base-matrices folder
+    - [aggregate_data_manifest.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/aggregate_data_manifest.csv) - aggregate markets for which to apply the aggregate calculations defined in [aggregate_trips.csv](https://github.com/RSGInc/bca4abm/blob/master/example/configs/aggregate_trips.csv) - each row in the manifest contains a trip matrix, an in-vehicle time matrix, an auto operating cost matrix, and a toll matrix.  Each matrix will be loaded for the base and build alternative from the base and build data folders.  These matrices + the additional settings in each row for units, value-of-time, etc. are referenced in the expressions. 
+    - base data folder
         - [testlos.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/testlos.omx) - base alternative level-of-service matrices - IVT, opercost, tollcost
         - [testtrips.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/testtrips.omx) - base alternative trips
-    - build-matrices folder
+    - build data folder
         - [testlos.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/testlos.omx) - build alternative level-of-service matrices - IVT, opercost, tollcost
         - [testtrips.omx](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/testtrips.omx) - build alternative trips
   3. Link data
     - [link_data_manifest.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/link_data_manifest.csv) - link time period tables to process in link processor.  The daily like table is not specified since it is handled by a separate daily link processor.
-    - base-matrices folder
+    - base data folder
       - [link_ampk.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/link_ampk.csv) - base alternative AM peak link records
       - [link_daily.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/base-matrices/link_daily.csv) - base alternative daily link records
-    - build-matrices folder
+    - build data folder
       - [link_ampk.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/link_ampk.csv) - build alternative AM peak link records
       - [link_daily.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/link_daily.csv) - build alternative daily  link records
