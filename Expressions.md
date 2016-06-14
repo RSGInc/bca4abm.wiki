@@ -8,6 +8,7 @@ Much of the power of the bca4abm framework comes from being able to specify Pyth
   - comments are specified with `#`
   - when editing the CSV files in Excel, use single quote `'` or space ` ` at the start of a cell to get Excel to accept the expression
   - the reserved keywords below for table names are just for clarity, in all cases you can also refer to the table as `df`
+  - all target fields specified in the expressions file will be aggregated and written out to the summary results file.  Each summary result entry is named as follows: the two digit processor abbreviation + the target field.  For example AO_base_auto_ownership_cost. 
 
 ## Reserved keywords for tables and/or matrices
   1. aggregate_trips.csv references the fields in aggregate_data_manifest.csv as: `base_trips, build_trips, base_ivt, build_ivt, vot, aoc_units, base_aoc, build_aoc, toll_units, base_toll, build_toll`
