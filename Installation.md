@@ -17,3 +17,4 @@
   - Open a command line window in the example folder
   - Set the PYPATH variable in install_bca4abm.bat to the Anaconda install
   - Run [install_bca4abm.bat](https://github.com/RSGInc/bca4abm/blob/master/example/install_bca.bat)
+  - Note that this needs to be done after making any revisions to the source code
