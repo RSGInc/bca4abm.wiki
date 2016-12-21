@@ -3,9 +3,9 @@
 
 Measure (with 2 digit processor code) | Module | Description | Unit
 --------|--------|-------------|-----
-AO_base_auto_ownership_cost | Auto Ownership cost |  | 
-AO_build_auto_ownership_cost | Auto Ownership cost |  | 
-AO_diff_auto_ownership_cost | Auto Ownership cost |  | 
+AO_base_auto_ownership_cost | Auto Ownership base cost |  | 
+AO_build_auto_ownership_cost | Auto Ownership build cost |  | 
+AO_diff_auto_ownership_cost | Auto Ownership difference in cost |  | 
 AT_aoc_benefit | Aggregate Trips auto ownership cost benefit |  | 
 AT_ivt_benefit | Aggregate Trips in-vehicle time benefit |  | 
 AT_toll_benefit | Aggregate Trips toll benefit |  | 
