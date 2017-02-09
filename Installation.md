@@ -7,12 +7,11 @@
   2. Create and Activate an Anaconda environment (basically a Python install just for this project)
     - Run ```conda create -n bca4abmtest python=2.7```
     - Run ```activate bca4abmtest``` to make this Python environment active.  You can re-use the environment on a later date by re-activating it.  
-  3. Get and install other required libraries, which can be found on the [Python Package Index](https://pypi.python.org/pypi).
-    - Run the following command on the activated conda Python environment: `pip install <packagename>`
-      * [orca](https://synthicity.github.io/orca) - the application orchestration tool (i.e. the module runner)
-      * [toolz](http://toolz.readthedocs.org/en/latest)
-      * [zbox](https://github.com/jiffyclub/zbox)
-      * [openmatrix](https://pypi.python.org/pypi/OpenMatrix/0.2.3) - OMX library
+  3. Get and install other required libraries, which can be found on the [Python Package Index](https://pypi.python.org/pypi).  Run the following command on the activated conda Python environment: `pip install <packagename>` for each package:
+    - [orca](https://synthicity.github.io/orca) - the application orchestration tool (i.e. the module runner)
+    - [toolz](http://toolz.readthedocs.org/en/latest)
+    - [zbox](https://github.com/jiffyclub/zbox)
+    - [openmatrix](https://pypi.python.org/pypi/OpenMatrix/0.2.3) - OMX library
   4. Get and install the bca4abm package
     - Clone the repo to your machine
     - Cd to the bca4abm repository folder
