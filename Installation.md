@@ -1,4 +1,4 @@
-  1. [Anaconda Python 2.7](https://www.continuum.io/downloads) - it is easier to install Anaconda Python 2.7 then to build up your own Python install + the scientific computing libraries required by bca4abm.  Anaconda comes with:
+  1. Install [Anaconda Python 2.7](https://www.continuum.io/downloads). It is easier to install Anaconda Python 2.7 then to build up your own Python install + the scientific computing libraries required by bca4abm.  Anaconda comes with:
     * [numpy](http://numpy.org) - matrix library
     * [pandas](http://pandas.pydata.org) - data table library
     * [pyyaml](http://pyyaml.org/wiki/PyYAML)
