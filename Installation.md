@@ -6,7 +6,7 @@
     * [numexpr](https://github.com/pydata/numexpr)
   2. Create and Activate an Anaconda environment (basically a Python install just for this project)
     - Run ```conda create -n bca4abmtest python=2.7```
-    - Run ```activate bca4abmtest``` to make this Python environment active.  You can re-use the environment by simply re-activating it.  
+    - Run ```activate bca4abmtest``` to make this Python environment active.  You can re-use the environment on a later date by re-activating it.  
   3. Get and install other required libraries, which can be found on the [Python Package Index](https://pypi.python.org/pypi).
     - Run the following command on the activated conda Python environment: `pip install <packagename>`
       * [orca](https://synthicity.github.io/orca) - the application orchestration tool (i.e. the module runner)
