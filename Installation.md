@@ -14,5 +14,5 @@
     - [openmatrix](https://pypi.python.org/pypi/OpenMatrix/0.2.3) - OMX library
   4. Get and install the bca4abm package
     - Clone the repo to your machine
-    - Cd to the bca4abm repository folder
+    - Change directory to the bca4abm repository folder
     - Install as a package in the activated conda  nvironment with ``python setup.py develop``
