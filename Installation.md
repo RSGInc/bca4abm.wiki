@@ -3,7 +3,7 @@
 * [numpy](http://numpy.org) - matrix library
 * [pandas](http://pandas.pydata.org) - data table library
 * [pyyaml](http://pyyaml.org/wiki/PyYAML)
-* [tables](http://www.pytables.org/) which requires [h5py](http://www.h5py.org/)
+* [tables](http://www.pytables.org/) which requires [h5py](http://www.h5py.org/) which requires [cython](http://cython.org/)
 * [numexpr](https://github.com/pydata/numexpr)
   2. Pip install the remaining libraries, which can be found on the [Python Package Index](https://pypi.python.org/pypi).  To pip install, run the following command on the command line: `pip install <packagename>`
 * [orca](https://synthicity.github.io/orca) - the application orchestration tool (i.e. the module runner)
