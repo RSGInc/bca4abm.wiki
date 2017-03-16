@@ -8,8 +8,8 @@ Much of the power of the bca4abm framework comes from being able to specify Pyth
   - comments are specified with `#`
   - when editing the CSV files in Excel, use single quote `'` or space ` ` at the start of a cell to get Excel to accept the expression
   - the reserved keywords below for table names are just for clarity, in all cases you can also refer to the table as `df`
-  - AB only: all target fields specified in the expressions file will be aggregated and written out to the summary results file.  Each summary result entry is named as follows: the two digit processor abbreviation + the target field.  For example: AO_base_auto_ownership_cost. 
-  - 4Step only: the `silo` column in the expressions files is used for specifying the relevant communities-of-concern (COC) for the result. An `*` is used to specify that the result applies to everyone.  If the result applies to just one COC, for example, low_income hhs, then the silo entry should correspond to a valid `coc_silos` entry in the setting file, such as `coc_lowinc.`
+  - *AB only*: all target fields specified in the expressions file will be aggregated and written out to the summary results file.  Each summary result entry is named as follows: the two digit processor abbreviation + the target field.  For example: AO_base_auto_ownership_cost. 
+  - *4Step only*: the `silo` column in the expressions files is used for specifying the relevant communities-of-concern (COC) for the result. An `*` is used to specify that the result applies to everyone.  If the result applies to just one COC, for example, low_income hhs, then the silo entry should correspond to a valid `coc_silos` entry in the setting file, such as `coc_lowinc.`
 
 ## Reserved keywords
   - ABM expression files:
