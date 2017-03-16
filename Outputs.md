@@ -39,7 +39,8 @@ The ABM and 4Step implementations have different summary output files.
   - aggregate_od_benefits.csv - OD processor calculated fields summed to each origin zone 
   - link_daily_benefits.csv - link processor calculated fields
 
-## Tracing files - if `trace_od: [5, 11]` is specified in the settings file
+## Tracing files
+If `trace_od` for example `trace_od: [5, 11]` is specified in the settings file
   - aggregate_demographics.csv - demographics processor calculated fields for the trace origin zone 
   - aggregate_zone.csv - zone processor calculated fields for the trace origin zone 
   - aggregate_od.csv - OD processor calculated fields for the trace OD pair 
