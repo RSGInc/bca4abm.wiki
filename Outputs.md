@@ -1,5 +1,7 @@
-## Summary Outputs
-  - summary_results.csv - all measures calculated by the program.  The table below lists the measures for the example.
+The ABM and 4Step implementations have different summary output files.  
+
+## ABM
+The summary_results.csv lists all measures calculated by the program.  The table below lists the measures for the example.
 
 Measure (with 2 digit processor code) | Module | Description | Unit
 --------|--------|-------------|-----
