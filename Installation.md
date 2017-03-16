@@ -15,4 +15,4 @@
   4. Get and install the bca4abm package
     - Clone the repo to your machine
     - Change directory to the bca4abm repository folder
-    - Install as a package in the activated conda  nvironment with ``python setup.py develop``
+    - Install as a package in the activated conda environment with ``python setup.py develop``
