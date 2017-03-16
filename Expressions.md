@@ -13,9 +13,15 @@ Much of the power of the bca4abm framework comes from being able to specify Pyth
   - 4Step:
     - the `silo` column in the expressions files is used for specifying the relevant communities-of-concern (COC) for the result. An `*` is used to specify that the result applies to everyone.  If the result applies to just one COC, for example, low_income hhs, then the silo entry should correspond to a valid `coc_silos` entry in the setting file, such as `coc_lowinc.`
 
-## Reserved keywords for tables and/or matrices
-  1. aggregate_trips.csv references the fields in aggregate_data_manifest.csv as: `base_trips, build_trips, base_ivt, build_ivt, vot, aoc_units, base_aoc, build_aoc, toll_units, base_toll, build_toll`
-  2. auto_ownership.csv, demographics.csv, physical_activity_person.csv refer to the person table as `persons`
-  3. link.csv, link_daily.csv refer to the links table as `links`
-  4. person_trips.csv refers to the trips table as `trips`
-  5. physical_activity_trip.csv refers to the base and build trips as `trips, base, build`
+## Reserved keywords
+  - ABM expression files:
+    1. aggregate_trips.csv references the fields in aggregate_data_manifest.csv as: `base_trips, build_trips, base_ivt, build_ivt, vot, aoc_units, base_aoc, build_aoc, toll_units, base_toll, build_toll`
+    2. auto_ownership.csv, demographics.csv, physical_activity_person.csv refer to the person table as `persons`
+    3. link.csv, link_daily.csv refer to the links table as `links`
+    4. person_trips.csv refers to the trips table as `trips`
+    5. physical_activity_trip.csv refers to the base and build trips as `trips, base, build`
+  - 4Step expression files:
+    1. aggregate_demographics.csv refers to the zone table as `cvals`
+    2. aggregate_zone.csv refers to the zone table as `zones`
+    3. aggregate_od.csv refers to the matrices specified in `aggregate_od_matrices` by name and appends `_base` or `_build` 
+    3. link.csv refers to the links table specified in the `link_daily_file_names` by `links` plus the name appended
