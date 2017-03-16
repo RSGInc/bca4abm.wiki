@@ -1,6 +1,6 @@
   - [Home](Home)
   - [Installation](Installation)
   - [Configuration](Configuration)
-  - [Running the Model](Running the Model)
+  - [Running the Model](Running-the-Model)
   - [Outputs](Outputs)
   - [Expressions](Expressions)
