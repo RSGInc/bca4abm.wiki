@@ -1,4 +1,4 @@
   - Activate the conda Python environment with ```activate bca4abmtest```
-  - Run ``python run_bca.py``
+  - Run ``python run_bca.py`` for either the AB or 4step example
   - bca4abm prints each module run and summarizes the measures calculated at the end
   - either example should run in less than a minute
