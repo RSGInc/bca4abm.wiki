@@ -24,7 +24,7 @@ There are two examples included in this repository: ABM and 4step (trip-based):
      2. write_results - writes measures to output files
   - Four-step bca4abm model steps (as defined in [run_bca.py](https://github.com/RSGInc/bca4abm/blob/master/example_4step/run_bca.py))
      1. initialize_output_store - creates the HDF5 output file
-     2. aggregate_demographics_processor - zone-based calculations of communities of concern (COC) / market segments
+     2. aggregate_demographics_processor - zone-based calculations to identify communities of concern (COC) / market segments
      2. aggregate_zone_processor - zone-based calculations such as auto ownership and destination choice logsums benefits
      2. aggregate_od_processor - OD pair-based calaculations such as travel time savings
      2. link_daily_processor - daily link-based calculations such as safety and emissions
