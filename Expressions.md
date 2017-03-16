@@ -22,6 +22,6 @@ Much of the power of the bca4abm framework comes from being able to specify Pyth
     5. physical_activity_trip.csv refers to the base and build trips as `trips, base, build`
   - 4Step expression files:
     1. aggregate_demographics.csv refers to the zone table as `cvals`
-    2. aggregate_zone.csv refers to the zone table as `zones`
+    2. aggregate_zone.csv refers to the zone table as `zones` and prepends `base_` or `build_` 
     3. aggregate_od.csv refers to the matrices specified in `aggregate_od_matrices` by name and appends `_base` or `_build` 
     3. link.csv refers to the links table specified in the `link_daily_file_names` by `links` plus the name appended
