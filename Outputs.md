@@ -21,3 +21,27 @@ The ABM and 4Step implementations have different summary output files.
   - trips_with_demographics.csv - results by trip
   - link_benefits.csv - link benefits by time period
   - link_daily_benefits.csv - daily link benefits
+
+## 4Step
+
+### Key outputs
+  - aggregate_results.csv - all calculated measures.  All silo tagged target fields specified in the expressions file will be aggregated and written out to the summary results file. Each calculated measure is a row with the following fields::
+    - Processor - processor name
+    - Target - target field name
+    - Description - field description 
+    - A column for each COC, such as coc_lowinc, coc_medinc, coc_highinc - calculated value
+    - everybody - calculated value
+ - bca_results.h5 - HDF5 database, which can be viewed with the [OMX viewer](https://github.com/osPlanning/omx/wiki/OMX-Viewer).  The file contains the aggregate_results table in pandas format and can be read into pandas with `pd.read_hdf`.
+
+## Intermediate outputs for debugging
+  - zone_demographics.csv - demographics processor calculated fields for each zone 
+  - aggregate_zone_benefits.csv - zone processor calculated fields for each zone 
+  - aggregate_od_benefits.csv - OD processor calculated fields summed to each origin zone 
+  - link_daily_benefits.csv - link processor calculated fields
+
+## Tracing files - if `trace_od: [5, 11]` is specified in the settings file
+  - aggregate_demographics.csv - demographics processor calculated fields for the trace origin zone 
+  - aggregate_zone.csv - zone processor calculated fields for the trace origin zone 
+  - aggregate_od.csv - OD processor calculated fields for the trace OD pair 
+  - link_daily_results_build.csv - build scenario link processor calculated fields for links in the trace origin or destination zone 
+  - link_daily_results_base.csv - base scenario link processor calculated fields for links in the trace origin or destination zone 
