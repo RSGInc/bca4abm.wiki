@@ -1,7 +1,7 @@
 ## ABM 
+The ABM configuration setup is as follows:
 
 ### Config folder files
-
   - [settings.yaml](https://github.com/RSGInc/bca4abm/blob/master/example/configs/settings.yaml) - the main settings file for the model run, which includes settings such as:
     - Global keys that can be used in the expression tables described below:
       - discount rate and annualization factor for all modules
@@ -52,16 +52,16 @@
       - [link_daily.csv](https://github.com/RSGInc/bca4abm/blob/master/example/data/build-matrices/link_daily.csv) - build alternative daily  link records
 
 ## 4step 
+The 4step configuration is as follows:
 
 ### Config folder files
-
   - settings.yaml - overall settings such as constants for each processor, annualization factor, input file names, etc.
   - aggregate_demographics.csv - expressions for coding zonal-based communities of concerns 
   - aggregate_zone.csv - expressions for aggregate zonal calculations - auto ownership and destination choice logsums
   - aggregate_od.csv - expressions for aggregate OD-pair calculations - travel time, travel time reliability, physical activity
   - link_daily.csv - expressions for link calculations - safety, vehicle operating costs, emissions, water, noise 
 
-### Base scenario folder
+### Base / Build scenario folder
   - link
     - linksMD1.csv - link MD1 period assignment results with the following required fields.  
     - linksPM2.csv - link PM2 assignment results with the same fields
@@ -78,8 +78,5 @@
      - Productions files such as ma.hboprh.csv (hbo high inc)
      - Destination choice logsums files such as ma.hbohdcls.csv (hbo high inc)
 
-### Build scenario folder
-Same files as the base scenario folder
-
-### Other tables
-     - moves_2010_summer_running_rates.csv - MOVES emissions rate table
+  - Build scenario folder has the same files as the base scenario folder
+  - MOVES emissions rate table - moves_2010_summer_running_rates.csv
