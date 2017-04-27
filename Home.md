@@ -9,23 +9,3 @@ bca4abm exposes most of its calculations in CSV files that contain numpy and pan
 bca4abm requires model outputs for both a base and a build alternative.  The required model outputs which are input to bca4abm need to be the same in each alternative.  The values in the model outputs can be different, but the files, the formats, the number of matrices, etc. all need to be the same.  
 
 All base and build alternative inputs are specified in the [Data folder](https://github.com/RSGInc/bca4abm/wiki/Configuration#data-folder-files).  All model outputs are input to bca4abm in either CSV format or [open matrix](https://github.com/osPlanning/omx) (OMX) format.  bca4abm outputs are described on the [Outputs](Outputs) page.
-
-### Example Implementations
-There are two examples included in this repository: ABM and 4step (trip-based):
-  - ABM bca4abm model steps (as defined in [run_bca.py](https://github.com/RSGInc/bca4abm/blob/master/example_abm/run_bca.py))
-     1. initialize_output_store - creates the HDF5 output file
-     2. demographics_processor - disaggregate person calculations
-     2. person_trips_processor - disaggregate trip calculations
-     2. auto_ownership_processor - disaggregate person (and HH) auto ownership calculations
-     2. physical_activity_processor - disaggregate person and trip physical activity calculations
-     2. aggregate_trips_processor - aggregate (matrix-based) calculations
-     2. link_daily_processor - daily link-based calculations
-     2. link_processor - time period link-based calculations
-     2. write_results - writes measures to output files
-  - 4step bca4abm model steps (as defined in [run_bca.py](https://github.com/RSGInc/bca4abm/blob/master/example_4step/run_bca.py))
-     1. initialize_output_store - creates the HDF5 output file
-     2. aggregate_demographics_processor - zone-based calculations to identify communities of concern (COC) / market segments
-     2. aggregate_zone_processor - zone-based calculations such as auto ownership and destination choice logsums benefits
-     2. aggregate_od_processor - OD pair-based calaculations such as travel time savings
-     2. link_daily_processor - daily link-based calculations such as safety and emissions
-     2. write_four_step_results - writes measures to output files
