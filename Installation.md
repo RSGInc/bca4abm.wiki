@@ -13,6 +13,4 @@
     - [zbox](https://github.com/jiffyclub/zbox)
     - [openmatrix](https://pypi.python.org/pypi/OpenMatrix/0.2.3) - OMX library
   - Get and install the bca4abm package
-    - Clone the repo to your machine
-    - Change directory to the bca4abm repository folder
-    - Install as a package in the activated conda environment with ``python setup.py develop``
+    - Run ```pip install https://github.com/RSGInc/bca4abm/zipball/master```
