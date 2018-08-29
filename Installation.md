@@ -2,8 +2,7 @@
     - [numpy](http://numpy.org) - matrix library  
     - [pandas](http://pandas.pydata.org) - data table library  
     - [pyyaml](http://pyyaml.org/wiki/PyYAML)  
-    - [tables](http://www.pytables.org/) which requires [h5py](http://www.h5py.org/) which requires [cython] 
- (http://cython.org/)
+    - [tables](http://www.pytables.org/) which requires [h5py](http://www.h5py.org/) which requires [cython](http://cython.org/)
     * [numexpr](https://github.com/pydata/numexpr)
   - Create and Activate an Anaconda environment (basically a Python install just for this project)
     - Run ```conda create -n bca4abmtest python=2.7```
