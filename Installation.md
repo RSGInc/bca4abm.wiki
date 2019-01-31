@@ -4,7 +4,7 @@
     - [pyyaml](http://pyyaml.org/wiki/PyYAML) - YAML library
     - [tables](http://www.pytables.org/) which requires [h5py](http://www.h5py.org/) which requires [cython](http://cython.org/)
     * [numexpr](https://github.com/pydata/numexpr) - fast numerical array expression evaluator 
-  - (Optional) Create and Activate an Anaconda environment (basically a Python install just for this project)
+  - (Optional) Create and activate an Anaconda environment (basically a Python install just for this project)
     - Run ```conda create -n bca4abmtest python=2.7```
     - Run ```activate bca4abmtest``` to make this Python environment active.  You can re-use the environment on a later date by re-activating it.  
   - Get and install other required libraries, which can be found on the [Python Package Index](https://pypi.python.org/pypi).  Run the following command on the activated conda Python environment: `pip install <packagename>` for each package.
